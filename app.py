@@ -17,7 +17,7 @@ except ImportError:
     DND_FILES = None
     HAS_DND = False
 
-APP_NAME = "Send Me"
+APP_NAME = "Sendt"
 APP_VERSION = "0.1"
 POLL_INTERVAL_MS = 1500
 
@@ -452,7 +452,7 @@ lbl_loading.pack()
 style_progress = ttk.Style()
 style_progress.theme_use("default")
 style_progress.configure(
-    "SendMe.Horizontal.TProgressbar",
+    "Sendt.Horizontal.TProgressbar",
     troughcolor="#e5e7eb",
     background="#2563eb",
     bordercolor="#e5e7eb",
@@ -462,7 +462,7 @@ style_progress.configure(
 )
 progress_bar = ttk.Progressbar(
     frame_loading,
-    style="SendMe.Horizontal.TProgressbar",
+    style="Sendt.Horizontal.TProgressbar",
     mode="determinate",
     maximum=100,
     length=240,
