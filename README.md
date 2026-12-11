@@ -1,4 +1,4 @@
-# Send Me
+# Sendt
 
 A lightweight, offline Windows desktop utility built with Python and Tkinter for transferring files and folders from PC to Android (`/sdcard/Download/`) over ADB using a bundled `platform-tools` binary.
 
@@ -12,7 +12,7 @@ A lightweight, offline Windows desktop utility built with Python and Tkinter for
 
 ## Usage
 1. nable USB Debugging on your Android device, connect it via USB, and approve the RSA debugging prompt on the phone screen.
-2. Launch SendMe.exe, wait for the status to show Connected, and click or drop files/folders into the dropzone.
+2. Launch Sendt.exe, wait for the status to show Connected, and click or drop files/folders into the dropzone.
 
 
 ## Project Structure
